@@ -104,22 +104,28 @@ export default {
 **`lint-staged.config.js`:**
 
 ```js
-const NO_COLOR = process.env.VSCODE_GIT_COMMAND ? ' --no-color' : ''
+// @ts-check
+// @ts-ignore
+export const NO_COLOR = process.env.VSCODE_GIT_COMMAND ? ' --no-color' : ''
 
-// eslint-disable-next-line no-console, unicorn/no-top-level-side-effects
+// eslint-disable-next-line no-console
 console.log('[lint-staged]')
 
-export function lintstagedConfig() {
+/** @param {{ before?: (string | (() => string))[], after?: (string | (() => string))[] }} options */
+export function lintstagedConfig({ before = [], after = [] } = {}) {
   return {
     '*': [
+      ...before,
       'eslint --cache --cache-location node_modules/.cache/eslint/ --cache-strategy content --no-warn-ignored --fix',
       'prettier --cache --cache-strategy content --log-level warn --ignore-unknown --no-error-on-unmatched-pattern --write',
+      ...after,
     ],
-    '**': () => `pnpm${NO_COLOR} type-check`,
   }
 }
 
-export default lintstagedConfig()
+export default lintstagedConfig({
+  before: [() => `pnpm${NO_COLOR} type-check`],
+})
 ```
 
 ### Ignore files
