@@ -53,7 +53,7 @@ See [browserslist/browserslist](https://github.com/browserslist/browserslist) fo
 
 ### Oxlint
 
-Strict config built from the falconDev app configs and [`@cloudflare/oxlint-config`](https://github.com/cloudflare/oxlint-config): where they disagree, the stricter setting wins. It enables the correctness, perf, suspicious, pedantic and style categories, the type-aware rules and the `anti-slop` and `falcondev` plugins.
+Extends [`@nkzw/oxlint-config`](https://github.com/nkzw-tech/oxlint-config) and makes it stricter with the falconDev app configs and [`@cloudflare/oxlint-config`](https://github.com/cloudflare/oxlint-config): where they disagree, the stricter setting wins. It enables the correctness, perf, suspicious, pedantic and style categories, the type-aware rules, nkzw's `quality` plugin and the `anti-slop` and `falcondev` plugins. nkzw's React rules run only in the `react()` preset, so they stay off Vue TSX.
 
 ```bash
 pnpm i -D oxlint tsrs @falcondev-oss/configs

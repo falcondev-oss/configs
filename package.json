@@ -83,6 +83,7 @@
     "@eslint-react/eslint-plugin": "^5.10.0",
     "@eslint/compat": "^2.1.0",
     "@nkzw/eslint-plugin": "^3.0.0",
+    "@nkzw/oxlint-config": "^4.1.0",
     "@nuxt/eslint-config": "^1.16.0",
     "@oxlint/plugins": "^1.95.0",
     "@shopify/eslint-plugin": "^50.0.0",

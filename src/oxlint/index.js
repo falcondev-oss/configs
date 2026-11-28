@@ -1,5 +1,6 @@
 // @ts-check
 /** @import { OxlintConfig, OxlintOverride } from 'oxlint' */
+import nkzw from '@nkzw/oxlint-config'
 
 const JS_FILES = ['**/*.{js,jsx,mjs,cjs}']
 const TS_FILES = ['**/*.{ts,tsx,mts,cts}']
@@ -10,27 +11,54 @@ const TEST_FILES = [
 ]
 const CONFIG_FILES = ['**/*.config.{js,ts,mjs,cjs,mts,cts}', '**/*.cjs', '**/*.cts']
 
+const { plugins = [], jsPlugins = [], rules = {}, overrides = [] } = nkzw
+
 /**
- * Strictest combination of the falconDev app configs and `@cloudflare/oxlint-config`.
- * Pass `env` explicitly next to `extends`: oxlint reads it from the root config only.
+ * @param {string} rule
+ * @returns {boolean}
+ */
+function isReactRule(rule) {
+  return /^(?:react|jsx-a11y)\//u.test(rule) || rule === '@nkzw/require-use-effect-arguments'
+}
+
+/** The React rules of `@nkzw/oxlint-config`, applied by the `react()` preset only. */
+const nkzwReactRules = Object.fromEntries(
+  Object.entries(rules).filter(([rule]) => isReactRule(rule)),
+)
+
+/**
+ * `@nkzw/oxlint-config` without its React plugins and rules, which would also run on Vue TSX, and
+ * without its overrides for one app's server entry points.
+ */
+const nkzwBase = {
+  ...nkzw,
+  plugins: plugins.filter((plugin) => plugin !== 'react' && plugin !== 'jsx-a11y'),
+  jsPlugins: jsPlugins ?? [],
+  // one key per rule, so the stricter settings below replace the nkzw ones
+  rules: Object.fromEntries(
+    Object.entries(rules)
+      .filter(([rule]) => !isReactRule(rule))
+      .map(([rule, setting]) => [
+        rule.replace(/^@typescript-eslint\//u, 'typescript/').replace(/^import-x\//u, 'import/'),
+        setting,
+      ]),
+  ),
+  overrides: overrides.filter((override) => override.rules?.['no-console'] !== 'off'),
+}
+
+/**
+ * `@nkzw/oxlint-config`, made stricter with the falconDev app configs and
+ * `@cloudflare/oxlint-config`. Pass `env` explicitly next to `extends`: oxlint reads it from the
+ * root config only.
  * @satisfies {OxlintConfig}
  */
 export const base = {
-  plugins: [
-    'eslint',
-    'typescript',
-    'unicorn',
-    'oxc',
-    'import',
-    'promise',
-    'node',
-    'vitest',
-    'jsdoc',
-  ],
+  ...nkzwBase,
+  plugins: [...nkzwBase.plugins, 'eslint', 'node', 'jsdoc'],
   jsPlugins: [
+    ...nkzwBase.jsPlugins,
     { name: 'anti-slop', specifier: import.meta.resolve('./plugins/anti-slop/index.js') },
     { name: 'falcondev', specifier: import.meta.resolve('./plugins/falcondev/index.js') },
-    { name: '@nkzw', specifier: import.meta.resolve('@nkzw/eslint-plugin') },
   ],
   categories: {
     correctness: 'error',
@@ -39,64 +67,32 @@ export const base = {
     pedantic: 'error',
     style: 'error',
   },
-  options: {
-    typeAware: true,
-    reportUnusedDisableDirectives: 'error',
-  },
-  env: {
-    builtin: true,
-    es2024: true,
-    node: true,
-    browser: true,
-  },
   rules: {
+    ...nkzwBase.rules,
+
+    // Stricter than @nkzw/oxlint-config.
+    'eqeqeq': 'error',
+    'prefer-arrow-callback': 'error',
+    'typescript/await-thenable': 'error',
+    'typescript/no-misused-promises': 'error',
+
     // Rules outside the enabled categories.
-    '@nkzw/no-instanceof': 'error',
-    'anti-slop/no-array-filter-map': 'error',
-    'anti-slop/no-reduce-accumulator-copy': 'error',
     'falcondev/no-comments': 'error',
     'falcondev/no-single-use-helper': 'error',
     'falcondev/require-disable-reason': 'error',
-    'anti-slop/no-chained-type-assertions': 'error',
-    'anti-slop/no-conditional-empty-object-spread': 'error',
     'anti-slop/no-em-dash': 'error',
-    'anti-slop/no-known-value-widening': 'error',
     'anti-slop/no-module-mocking': 'error',
-    'anti-slop/no-object-parameters': 'error',
-    'anti-slop/no-reflect-apply': 'error',
-    'anti-slop/no-reflect-get': 'error',
     'anti-slop/no-runtime-typeof': 'error',
     'anti-slop/no-shape-in-symbol-names': 'error',
     'anti-slop/no-unknown-parameters': 'error',
-    'anti-slop/no-unknown-returns': 'error',
-    'anti-slop/no-unknown-type-aliases': 'error',
-    'anti-slop/no-unsafe-dictionary-type': 'error',
-    'anti-slop/no-widen-then-assert': 'error',
     'anti-slop/require-safety-comment-for-type-assertion': 'error',
-    'import/export': 'error',
     'import/no-cycle': 'error',
-    'no-console': 'error',
-    'no-empty': 'error',
     'no-param-reassign': ['error', { props: false }],
-    'no-regex-spaces': 'error',
-    'no-undef': 'error',
-    'no-useless-assignment': 'error',
-    'no-var': 'error',
     'node/handle-callback-err': ['error', '^(err|error)$'],
-    'oxc/bad-bitwise-operator': 'error',
-    'promise/no-return-in-finally': 'error',
-    'typescript/no-empty-object-type': 'error',
-    'typescript/no-explicit-any': 'error',
-    'typescript/no-import-type-side-effects': 'error',
     'typescript/no-non-null-assertion': 'error',
-    'typescript/no-require-imports': 'error',
     'typescript/use-unknown-in-catch-callback-variable': 'error',
-    'unicorn/no-abusive-eslint-disable': 'error',
     'unicorn/no-array-reduce': ['error', { allowSimpleOperations: true }],
-    'unicorn/no-magic-array-flat-depth': 'error',
     'unicorn/prefer-module': 'error',
-    'unicorn/prefer-node-protocol': 'error',
-    'unicorn/prefer-number-properties': 'error',
 
     // Category rules with options.
     'import/consistent-type-specifier-style': ['error', 'prefer-top-level'],
@@ -110,10 +106,8 @@ export const base = {
         fix: { imports: 'safe-fix', variables: 'off' },
       },
     ],
-    'no-warning-comments': ['error', { terms: ['@nocommit'] }],
     'one-var': ['error', { initialized: 'never' }],
     'sort-imports': ['error', { ignoreDeclarationSort: true, ignoreCase: true }],
-    'typescript/array-type': ['error', { default: 'generic' }],
     'typescript/consistent-type-imports': ['error', { fixStyle: 'separate-type-imports' }],
     'typescript/method-signature-style': ['error', 'property'],
     'typescript/no-confusing-void-expression': [
@@ -254,29 +248,11 @@ export const base = {
     'vitest/warn-todo': 'off',
   },
   overrides: [
+    ...nkzwBase.overrides,
     {
-      // TypeScript reports these itself.
+      // `typescript/only-throw-error` checks the thrown type
       files: TS_FILES,
-      rules: {
-        'constructor-super': 'off',
-        'getter-return': 'off',
-        'no-class-assign': 'off',
-        'no-const-assign': 'off',
-        'no-dupe-class-members': 'off',
-        'no-dupe-keys': 'off',
-        'no-func-assign': 'off',
-        'no-import-assign': 'off',
-        'no-new-native-nonconstructor': 'off',
-        'no-obj-calls': 'off',
-        'no-redeclare': 'off',
-        'no-setter-return': 'off',
-        'no-this-before-super': 'off',
-        'no-throw-literal': 'off', // `typescript/only-throw-error` checks the thrown type
-        'no-undef': 'off',
-        'no-unreachable': 'off',
-        'no-unsafe-negation': 'off',
-        'no-with': 'off',
-      },
+      rules: { 'no-throw-literal': 'off' },
     },
     {
       // Plain JavaScript has no types to check values against.
@@ -346,12 +322,8 @@ export function react(files = ['**/*.{jsx,tsx}']) {
     files,
     plugins: ['react', 'jsx-a11y'],
     rules: {
-      '@nkzw/require-use-effect-arguments': 'error',
+      ...nkzwReactRules,
       'falcondev/no-module-let-write-in-react': 'error',
-      'react/button-has-type': 'error',
-      'react/no-unknown-property': 'error',
-      'react/require-render-return': 'error',
-      'react/unsupported-syntax': 'error',
 
       // Style preferences that no source enforces.
       'react/function-component-definition': 'off',
