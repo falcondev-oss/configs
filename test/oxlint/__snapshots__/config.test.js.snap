@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`base config and presets report on the files they scope 1`] = `
+[
+  "e2e/login.ts falcondev(e2e-literal-locator-name)",
+  "react/Button.tsx @nkzw(require-use-effect-arguments)",
+  "react/Button.tsx react(button-has-type)",
+  "server/run.ts falcondev(no-raw-time-read)",
+  "server/run.ts falcondev(prefer-effect)",
+  "src/base.ts anti-slop(no-array-filter-map)",
+  "src/base.ts anti-slop(no-reflect-get)",
+  "src/base.ts anti-slop(no-unknown-parameters)",
+  "src/base.ts eslint(curly)",
+  "src/base.ts eslint(eqeqeq)",
+  "src/base.ts eslint(no-console)",
+  "src/base.ts typescript(no-floating-promises)",
+  "src/base.ts typescript(no-non-null-assertion)",
+  "vue/Card.tsx falcondev(no-empty-jsx-fragment)",
+]
+`;

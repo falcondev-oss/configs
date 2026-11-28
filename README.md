@@ -51,6 +51,42 @@ If no configuration is found, browserslist [defaults to](https://github.com/brow
 
 See [browserslist/browserslist](https://github.com/browserslist/browserslist) for more details.
 
+### Oxlint
+
+Strict config built from the falconDev app configs and [`@cloudflare/oxlint-config`](https://github.com/cloudflare/oxlint-config): where they disagree, the stricter setting wins. It enables the correctness, perf, suspicious, pedantic and style categories, the type-aware rules and the `anti-slop` and `falcondev` plugins.
+
+```bash
+pnpm i -D oxlint tsrs @falcondev-oss/configs
+```
+
+**`oxlint.config.ts`:**
+
+```ts
+import base, { effect, tanstackQuery, vue } from '@falcondev-oss/configs/oxlint'
+import { defineConfig } from 'oxlint'
+
+export default defineConfig({
+  extends: [base, vue(), effect(['server/**']), tanstackQuery()],
+  // oxlint reads `env` from the root config only
+  env: base.env,
+})
+```
+
+With [Vite+](https://viteplus.dev), put the same object in the `lint` field of `vite.config.ts` and run `vp lint`.
+
+Each preset takes the files it applies to and has a default:
+
+| Preset            | Default files                   | Adds                                                                         |
+| ----------------- | ------------------------------- | ---------------------------------------------------------------------------- |
+| `vue()`           | `**/*.tsx`                      | Vue TSX slot rules                                                           |
+| `react()`         | `**/*.{jsx,tsx}`                | `react` and `jsx-a11y` plugins, React Compiler and hook rules                |
+| `reactNative()`   | `**/*.{js,jsx,ts,tsx}`          | Hermes globals, no browser globals. Use it together with `react()`           |
+| `effect()`        | `**/*.{ts,tsx,mts,cts}`         | Effect instead of `async` and `new Promise`, `Clock` instead of `new Date()` |
+| `tanstackQuery()` | all JS and TS files             | `@tanstack/eslint-plugin-query`                                              |
+| `playwright()`    | `**/e2e/**`, `**/*.e2e.{js,ts}` | `eslint-plugin-playwright` and locator rules                                 |
+
+Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.
+
 ### Prettier
 
 **`prettier.config.js`:**
