@@ -128,7 +128,7 @@ pnpm i -D fallow @falcondev-oss/configs
 }
 ```
 
-`rules` merges key by key with the shared config. An array in your config replaces the shared one: repeat the shared `ignoreExports` entry when you set your own.
+`rules` merges key by key with the shared config. An array in your config replaces the shared one: repeat the shared `ignoreExports` and `ignoreFindings` entries when you set your own.
 
 ### Prettier
 

@@ -62,6 +62,7 @@ test('fallow extends the shared config from the installed package', () => {
   expect(status).toBe(0)
   const config = JSON.parse(stdout)
   expect(config.includeEntryExports).toBe(true)
+  expect(config.ignoreFindings).toEqual(['**/*.css'])
   expect(config.ignoreExports).toEqual([
     { file: '**/*.config.{js,ts,mjs,mts,cjs,cts}', exports: ['default'] },
   ])

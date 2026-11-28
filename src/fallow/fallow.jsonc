@@ -1,7 +1,7 @@
 // Shared fallow config. Extend it with
 //   "extends": ["npm:@falcondev-oss/configs/src/fallow/fallow.jsonc"]
 // `rules` merges key by key, but an array in your config replaces the array here: repeat these
-// entries when you set `ignoreExports` yourself.
+// entries when you set `ignoreExports` or `ignoreFindings` yourself.
 {
   "includeEntryExports": true,
   "ignoreExports": [
@@ -10,6 +10,8 @@
       "exports": ["default"],
     },
   ],
+  // stylesheets are entry points of the bundler, which fallow does not see
+  "ignoreFindings": ["**/*.css"],
   "rules": {
     "unused-exports": "error",
     "unused-types": "error",
