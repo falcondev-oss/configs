@@ -7,6 +7,8 @@
   "keywords": [
     "eslint-config",
     "oxlint-config",
+    "oxfmt-config",
+    "fallow-config",
     "prettier-config",
     "commitlint-config"
   ],
@@ -21,6 +23,10 @@
     "./oxlint": {
       "types": "./src/oxlint/index.d.ts",
       "default": "./src/oxlint/index.js"
+    },
+    "./oxfmt": {
+      "types": "./src/oxfmt/index.d.ts",
+      "default": "./src/oxfmt/index.js"
     },
     "./commitlint": {
       "default": "./src/commitlint/index.js"
@@ -41,6 +47,8 @@
   },
   "peerDependencies": {
     "eslint": ">=10.6.0",
+    "fallow": ">=3.50.0",
+    "oxfmt": ">=0.80.0",
     "oxlint": ">=1.94.0",
     "prettier": ">=3.9.3",
     "tsrs": ">=7.1.0-beta.tsrs4",
@@ -48,6 +56,12 @@
     "typescript-eslint": ">=8.62.1"
   },
   "peerDependenciesMeta": {
+    "fallow": {
+      "optional": true
+    },
+    "oxfmt": {
+      "optional": true
+    },
     "oxlint": {
       "optional": true
     },
@@ -82,6 +96,8 @@
     "@types/node": "^24.13.2",
     "bumpp": "^11.1.0",
     "eslint": "^10.6.0",
+    "fallow": "^3.50.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "prettier": "^3.9.3",
     "tsrs": "7.1.0-beta.tsrs5",

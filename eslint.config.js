@@ -6,7 +6,7 @@ export default eslintConfig({
   .append({ ignores: ['test/oxlint/fixture/'] })
   .append({
     // `@returns` carries the type in JavaScript, not prose
-    files: ['src/oxlint/**', 'test/oxlint/**'],
+    files: ['src/oxlint/**', 'test/**'],
     rules: { 'jsdoc/require-returns-description': 'off' },
   })
   .append({
