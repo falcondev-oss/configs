@@ -7,3 +7,7 @@ export default defineConfig({
   sortTailwindcss: { ...base.sortTailwindcss, stylesheet: './app/assets/css/main.css' },
   ignorePatterns: [...base.ignorePatterns, 'server/generated/'],
 })
+
+// the other options keep their oxfmt types
+export const semi: boolean | undefined = base.semi
+export const printWidth: number | undefined = base.printWidth
