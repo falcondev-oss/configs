@@ -1,6 +1,8 @@
-import type { OxfmtConfig } from 'oxfmt'
+import type { OxfmtConfig, SortTailwindcssConfig } from 'oxfmt'
 
-export declare const oxfmtConfig: OxfmtConfig &
-  Required<Pick<OxfmtConfig, 'ignorePatterns' | 'sortTailwindcss'>>
+declare const config: Omit<OxfmtConfig, 'ignorePatterns' | 'sortTailwindcss'> & {
+  ignorePatterns: string[]
+  sortTailwindcss: SortTailwindcssConfig
+}
 
-export default oxfmtConfig
+export default config

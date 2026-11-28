@@ -1,11 +1,11 @@
 // @ts-check
 import { spawnSync } from 'node:child_process'
-import { mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-import { expect, test } from 'vitest'
+import { expect, onTestFinished, test } from 'vitest'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 
@@ -15,6 +15,7 @@ const root = fileURLToPath(new URL('..', import.meta.url))
  */
 function project() {
   const dir = mkdtempSync(path.join(tmpdir(), 'configs-'))
+  onTestFinished(() => rmSync(dir, { recursive: true, force: true }))
   mkdirSync(path.join(dir, 'node_modules/@falcondev-oss'), { recursive: true })
   symlinkSync(root, path.join(dir, 'node_modules/@falcondev-oss/configs'))
   writeFileSync(path.join(dir, 'package.json'), '{ "type": "module", "private": true }\n')
