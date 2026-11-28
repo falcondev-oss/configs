@@ -1,6 +1,6 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": { "types": ["node"], "skipLibCheck": true },
-  "include": [".", "../../test/oxlint"],
+  "include": [".", "../oxfmt", "../../test"],
   "exclude": ["../../test/oxlint/fixture"]
 }

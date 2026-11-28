@@ -1,0 +1,35 @@
+// Shared fallow config. Extend it with
+//   "extends": ["npm:@falcondev-oss/configs/src/fallow/fallow.jsonc"]
+// `rules` merges key by key, but an array in your config replaces the array here: repeat these
+// entries when you set `ignoreExports` yourself.
+{
+  "includeEntryExports": true,
+  "ignoreExports": [
+    {
+      "file": "**/*.config.{js,ts,mjs,mts,cjs,cts}",
+      "exports": ["default"],
+    },
+  ],
+  "rules": {
+    "unused-exports": "error",
+    "unused-types": "error",
+    "unused-files": "error",
+    "unused-dependencies": "error",
+    "unused-dev-dependencies": "error",
+    "unused-optional-dependencies": "off",
+    "unused-class-members": "error",
+    "unused-enum-members": "error",
+    "unlisted-dependencies": "error",
+    // TypeScript reports unresolved imports
+    "unresolved-imports": "off",
+    "duplicate-exports": "off",
+    // the oxlint config checks import cycles with `import/no-cycle`
+    "circular-dependencies": "off",
+    "unused-dependency-overrides": "off",
+    "boundary-violation": "off",
+    "policy-violation": "off",
+    "unused-catalog-entries": "error",
+    "unresolved-catalog-references": "error",
+    "empty-catalog-groups": "error",
+  },
+}

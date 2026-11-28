@@ -87,6 +87,49 @@ Each preset takes the files it applies to and has a default:
 
 Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.
 
+### oxfmt
+
+The same style as the Prettier config, for [oxfmt](https://oxc.rs/docs/guide/usage/formatter). oxfmt has no `extends`: spread the config and append your own ignore patterns. oxfmt also reads `.gitignore` and `.prettierignore`.
+
+```bash
+pnpm i -D oxfmt @falcondev-oss/configs
+```
+
+**`oxfmt.config.ts`:**
+
+```ts
+import base from '@falcondev-oss/configs/oxfmt'
+import { defineConfig } from 'oxfmt'
+
+export default defineConfig({
+  ...base,
+  sortTailwindcss: { ...base.sortTailwindcss, stylesheet: './app/assets/css/main.css' },
+  ignorePatterns: [...base.ignorePatterns, 'server/generated/'],
+})
+```
+
+With Vite+, put the same object in the `fmt` field of `vite.config.ts`.
+
+### fallow
+
+Rules for [fallow](https://fallow.tools) dead-code analysis.
+
+```bash
+pnpm i -D fallow @falcondev-oss/configs
+```
+
+**`.fallowrc.jsonc`:**
+
+```jsonc
+{
+  "$schema": "./node_modules/fallow/schema.json",
+  "extends": ["npm:@falcondev-oss/configs/src/fallow/fallow.jsonc"],
+  "entry": ["scripts/*.ts"],
+}
+```
+
+`rules` merges key by key with the shared config. An array in your config replaces the shared one: repeat the shared `ignoreExports` entry when you set your own.
+
 ### Prettier
 
 **`prettier.config.js`:**
