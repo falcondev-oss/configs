@@ -35,9 +35,16 @@
   "files": [
     "./src"
   ],
-  "engines": {
-    "node": "24",
-    "pnpm": "11"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11",
+      "onFail": "warn"
+    }
   },
   "scripts": {
     "lint": "eslint . && prettier --check .",
