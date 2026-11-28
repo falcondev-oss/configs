@@ -68,7 +68,10 @@ const e = '// not a comment'
 `,
       filename: 'cases.tsx',
     },
-    `// @vitest-environment node
+    `/**
+ * @license MIT
+ */
+// @vitest-environment node
 /** @jsxImportSource vue */
 // prettier-ignore
 /* v8 ignore next */
@@ -79,6 +82,12 @@ const h = import(/* @vite-ignore */ path)
     {
       code: 'export function f() { return/* the answer */1 }',
       output: 'export function f() { return 1 }',
+      errors: 1,
+    },
+    {
+      code: 'const x = <span>foo{/* c */}bar</span>',
+      output: 'const x = <span>foobar</span>',
+      filename: 'cases.tsx',
       errors: 1,
     },
     {
