@@ -82,6 +82,11 @@ const h = import(/* @vite-ignore */ path)
       errors: 1,
     },
     {
+      code: 'export function f() { return/* explanation\n*/1 }',
+      output: 'export function f() { return\n1 }',
+      errors: 1,
+    },
+    {
       code: `// plain
 const a = 1 // trailing
 /* block */ const b = 2

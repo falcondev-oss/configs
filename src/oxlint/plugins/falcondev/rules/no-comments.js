@@ -50,10 +50,7 @@ export const noCommentsRule = defineRule({
             messageId: 'comment',
             fix: (fixer) => {
               const range = removalRange(text, (container ?? comment).range)
-              // keep the tokens on both sides apart: `return/* c */1` must not become `return1`
-              const joinsTokens =
-                /\S/u.test(text[range[0] - 1] ?? '') && /\S/u.test(text[range[1]] ?? '')
-              return fixer.replaceTextRange(range, joinsTokens ? ' ' : '')
+              return fixer.replaceTextRange(range, replacement(text, range))
             },
           })
         }
@@ -77,4 +74,20 @@ function removalRange(text, [start, end]) {
     return [lineStart, Math.min(lineEnd + 1, text.length)]
   if (before.trim() === '') return [start, end + after.length - after.trimStart().length]
   return [start - (before.length - before.trimEnd().length), end]
+}
+
+/**
+ * What replaces a removed inline comment, so the code around it keeps its meaning: a line break
+ * where the comment held one (automatic semicolon insertion after `return` depends on it), a space
+ * where it was the only separator (`return/* c *\/1` must not become `return1`).
+ * @param {string} text
+ * @param {[number, number]} range
+ * @returns {string}
+ */
+function replacement(text, [start, end]) {
+  const wholeLines =
+    (start === 0 || text[start - 1] === '\n') && (end === text.length || text[end - 1] === '\n')
+  if (wholeLines) return ''
+  if (/[\n\r\u{2028}\u{2029}]/u.test(text.slice(start, end))) return '\n'
+  return /\S/u.test(text[start - 1] ?? '') && /\S/u.test(text[end] ?? '') ? ' ' : ''
 }
