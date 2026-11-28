@@ -212,6 +212,7 @@ ruleTester.run('prefer-effect', preferEffectRule, {
     'procedure.handler(async ({ context }) => { const f = async () => 1; return f() })',
     'base.use(async ({ next }) => next())',
     "step.do('name', async () => 1)",
+    "workflow.handle(async (input, step) => step.do('send', async () => 1))",
     'query(async (db) => db.user.count())',
     'db.transaction(async (tx) => tx.user.count())',
     'Effect.promise(async () => file.arrayBuffer())',

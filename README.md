@@ -85,6 +85,12 @@ Each preset takes the files it applies to and has a default:
 | `tanstackQuery()` | all JS and TS files             | `@tanstack/eslint-plugin-query`                                                      |
 | `playwright()`    | `**/e2e/**`, `**/*.e2e.{js,ts}` | `eslint-plugin-playwright` and locator rules                                         |
 
+A preset applies its rules in an override, and overrides win over root `rules`. To turn off a preset rule, do it in an override for the same files (for `react()` and `vue()`, also repeat `plugins: ['jsx-a11y']` there):
+
+```ts
+overrides: [{ files: ['server/jobs/**'], rules: { 'falcondev/prefer-effect': 'off' } }]
+```
+
 Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.
 
 ### oxfmt
