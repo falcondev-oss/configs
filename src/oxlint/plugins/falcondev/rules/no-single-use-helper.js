@@ -22,27 +22,11 @@ export const noSingleUseHelperRule = defineRule({
       singleUseValue:
         '`{{name}}` takes no arguments and has a single call site, so it is a value behind parentheses. Make it a `const`, or inline it at the call site if it must stay lazy.',
     },
-    schema: [
-      {
-        type: 'object',
-        properties: {
-          maxComplexity: { type: 'integer', minimum: 1 },
-        },
-        additionalProperties: false,
-      },
-    ],
-    defaultOptions: [{ maxComplexity: 1 }],
   },
   createOnce(context) {
     return {
       Program() {
         const { scopeManager, visitorKeys } = context.sourceCode
-        const [options] = context.options
-        const configured =
-          typeof options === 'object' && options !== null && !Array.isArray(options)
-            ? options.maxComplexity
-            : undefined
-        const maxComplexity = typeof configured === 'number' ? configured : 1
         for (const scope of scopeManager.scopes) {
           for (const variable of scope.variables) {
             if (/^[A-Z]/u.test(variable.name) || /^use[A-Z]/u.test(variable.name)) continue
@@ -141,7 +125,7 @@ export const noSingleUseHelperRule = defineRule({
             const tally = { branches: 0, returns: 0 }
             if (fn.body) tallyControlFlow(fn.body, visitorKeys, tally)
             const complexity = 1 + tally.branches + Math.max(0, tally.returns - 1)
-            if (complexity > maxComplexity) continue
+            if (complexity > 1) continue
 
             context.report({
               node: definition.name,

@@ -2,6 +2,7 @@
 import { defineRule } from '@oxlint/plugins'
 
 /** @import { ESTree } from '@oxlint/plugins' */
+import { resolveVariable } from '../../anti-slop/shared/scope.js'
 
 const compiledName = /^(?:use[A-Z0-9]|[A-Z])/
 
@@ -18,23 +19,27 @@ export const noModuleLetWriteInReactRule = defineRule({
     },
   },
   createOnce(context) {
-    const moduleLets = /** @type {Set<string>} */ (new Set())
+    /**
+     * Whether `identifier` resolves to a `let` declared at the top level of the module.
+     * @param {ESTree.Node & { name: string }} identifier
+     */
+    const isModuleLet = (identifier) => {
+      const variable = resolveVariable(context.sourceCode, identifier)
+      if (variable === null) return false
+      if (variable.scope.type !== 'module' && variable.scope.type !== 'global') return false
+      return variable.defs.some(
+        (definition) =>
+          definition.type === 'Variable' &&
+          definition.parent?.type === 'VariableDeclaration' &&
+          definition.parent.kind === 'let',
+      )
+    }
     const report = (/** @type {ESTree.Node} */ node, /** @type {ESTree.Node} */ target) => {
-      if (target.type !== 'Identifier' || !moduleLets.has(target.name)) return
+      if (target.type !== 'Identifier' || !isModuleLet(target)) return
       if (!isInsideCompiledFunction(node)) return
       context.report({ node, messageId: 'write', data: { name: target.name } })
     }
     return {
-      Program(node) {
-        moduleLets.clear()
-        for (const statement of node.body) {
-          const declaration =
-            statement.type === 'ExportNamedDeclaration' ? statement.declaration : statement
-          if (declaration?.type !== 'VariableDeclaration' || declaration.kind !== 'let') continue
-          for (const declarator of declaration.declarations)
-            if (declarator.id.type === 'Identifier') moduleLets.add(declarator.id.name)
-        }
-      },
       AssignmentExpression(node) {
         report(node, node.left)
       },

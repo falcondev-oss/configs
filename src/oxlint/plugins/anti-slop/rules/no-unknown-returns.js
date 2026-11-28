@@ -1,9 +1,10 @@
 // @ts-check
 import { defineRule } from '@oxlint/plugins'
 
-/** @import { ESTree } from '@oxlint/plugins' */
-
 import { lexicalTypeParameterNames } from '../shared/lexical-type-parameters.js'
+
+/** @import { ESTree } from '@oxlint/plugins' */
+import { referencedAliasName } from '../shared/type-annotations.js'
 
 /**
  * @typedef {| ESTree.ArrowFunctionExpression
@@ -14,20 +15,6 @@ import { lexicalTypeParameterNames } from '../shared/lexical-type-parameters.js'
  *   | ESTree.TSFunctionType
  *   | ESTree.TSMethodSignature} FunctionWithReturnType
  */
-
-/**
- * @param {ESTree.TSType} type
- * @returns {string | null}
- */
-function referencedAliasName(type) {
-  if (type.type === 'TSParenthesizedType') return referencedAliasName(type.typeAnnotation)
-  if (type.type !== 'TSTypeReference' || type.typeName.type !== 'Identifier') return null
-  return type.typeArguments === null ||
-    type.typeArguments === undefined ||
-    type.typeArguments.params.length === 0
-    ? type.typeName.name
-    : null
-}
 
 export const noUnknownReturnsRule = defineRule({
   meta: {

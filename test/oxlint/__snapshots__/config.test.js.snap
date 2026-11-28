@@ -16,5 +16,6 @@ exports[`base config and presets report on the files they scope 1`] = `
   "src/base.ts typescript(no-floating-promises)",
   "src/base.ts typescript(no-non-null-assertion)",
   "vue/Card.tsx falcondev(no-empty-jsx-fragment)",
+  "vue/Card.tsx jsx-a11y(alt-text)",
 ]
 `;

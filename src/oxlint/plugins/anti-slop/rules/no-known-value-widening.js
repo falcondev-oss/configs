@@ -7,7 +7,8 @@ import {
   isKnownEvidenceExpression,
 } from '../shared/dictionary-types.js'
 
-/** @import { ESTree, Scope, SourceCode, Variable } from '@oxlint/plugins' */
+/** @import { ESTree, SourceCode, Variable } from '@oxlint/plugins' */
+import { resolveVariable } from '../shared/scope.js'
 /** @import { TypeEnvironment, WideningTarget } from '../shared/dictionary-types.js' */
 
 /**
@@ -30,21 +31,6 @@ function unwrapExpression(expression) {
     current = current.expression
   }
   return current
-}
-
-/**
- * @param {SourceCode} sourceCode
- * @param {ESTree.IdentifierReference} identifier
- * @returns {Variable | null}
- */
-function resolveVariable(sourceCode, identifier) {
-  /** @type {Scope | null} */ let scope = sourceCode.getScope(identifier)
-  while (scope !== null) {
-    const variable = scope.set.get(identifier.name)
-    if (variable !== undefined) return variable
-    scope = scope.upper
-  }
-  return null
 }
 
 /**
@@ -97,17 +83,6 @@ function hasKnownEvidence(
   }
   visitedVariables.add(variable)
   return hasKnownEvidence(sourceCode, declarator.init, visitedVariables)
-}
-
-/**
- * @param {ESTree.TSTypeAnnotation | null | undefined} annotation
- * @param {TypeEnvironment} environment
- * @returns {WideningTarget | null}
- */
-function annotationTarget(annotation, environment) {
-  return annotation === null || annotation === undefined
-    ? null
-    : classifyWideningTarget(annotation.typeAnnotation, environment)
 }
 
 /**
@@ -213,7 +188,10 @@ export const noKnownValueWideningRule = defineRule({
 
     const targetFromAnnotation = (
       /** @type {ESTree.TSTypeAnnotation | null | undefined} */ annotation,
-    ) => (environment === null ? null : annotationTarget(annotation, environment))
+    ) =>
+      environment === null || annotation === null || annotation === undefined
+        ? null
+        : classifyWideningTarget(annotation.typeAnnotation, environment)
 
     return {
       Program(node) {

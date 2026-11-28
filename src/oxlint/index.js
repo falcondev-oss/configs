@@ -11,12 +11,6 @@ const TEST_FILES = [
 const CONFIG_FILES = ['**/*.config.{js,ts,mjs,cjs,mts,cts}', '**/*.cjs', '**/*.cts']
 
 /**
- * @param {string} specifier
- * @returns {string}
- */
-const resolve = (specifier) => import.meta.resolve(specifier)
-
-/**
  * Strictest combination of the falconDev app configs and `@cloudflare/oxlint-config`.
  * Pass `env` explicitly next to `extends`: oxlint reads it from the root config only.
  * @satisfies {OxlintConfig}
@@ -34,9 +28,9 @@ export const base = {
     'jsdoc',
   ],
   jsPlugins: [
-    { name: 'anti-slop', specifier: resolve('./plugins/anti-slop/index.js') },
-    { name: 'falcondev', specifier: resolve('./plugins/falcondev/index.js') },
-    { name: '@nkzw', specifier: resolve('@nkzw/eslint-plugin') },
+    { name: 'anti-slop', specifier: import.meta.resolve('./plugins/anti-slop/index.js') },
+    { name: 'falcondev', specifier: import.meta.resolve('./plugins/falcondev/index.js') },
+    { name: '@nkzw', specifier: import.meta.resolve('@nkzw/eslint-plugin') },
   ],
   categories: {
     correctness: 'error',
@@ -331,6 +325,7 @@ const preset = (override, rest = []) => ({ overrides: [override, ...rest] })
 export function vue(files = ['**/*.tsx']) {
   return preset({
     files,
+    plugins: ['jsx-a11y'],
     rules: {
       'falcondev/no-computed-jsx-slot-children': 'error',
       'falcondev/no-empty-jsx-fragment': 'error',
@@ -374,7 +369,6 @@ export function react(files = ['**/*.{jsx,tsx}']) {
 export function reactNative(files = ['**/*.{js,jsx,ts,tsx}']) {
   return preset({
     files,
-    env: { browser: false },
     rules: {
       'no-restricted-globals': [
         'error',
@@ -399,7 +393,10 @@ export function effect(files = TS_FILES) {
     {
       files,
       jsPlugins: [
-        { name: 'anti-slop-effect', specifier: resolve('./plugins/anti-slop-effect/index.js') },
+        {
+          name: 'anti-slop-effect',
+          specifier: import.meta.resolve('./plugins/anti-slop-effect/index.js'),
+        },
       ],
       rules: {
         'anti-slop-effect/no-service-constructor-imports': 'error',
@@ -427,7 +424,9 @@ export function effect(files = TS_FILES) {
 export function tanstackQuery(files = ['**/*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}']) {
   return preset({
     files,
-    jsPlugins: [{ name: '@tanstack/query', specifier: resolve('@tanstack/eslint-plugin-query') }],
+    jsPlugins: [
+      { name: '@tanstack/query', specifier: import.meta.resolve('@tanstack/eslint-plugin-query') },
+    ],
     rules: {
       '@tanstack/query/exhaustive-deps': 'error',
       '@tanstack/query/infinite-query-property-order': 'error',
@@ -447,7 +446,7 @@ export function tanstackQuery(files = ['**/*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}']) 
 export function playwright(files = ['**/e2e/**', '**/*.e2e.{js,ts}']) {
   return preset({
     files,
-    jsPlugins: [{ name: 'playwright', specifier: resolve('eslint-plugin-playwright') }],
+    jsPlugins: [{ name: 'playwright', specifier: import.meta.resolve('eslint-plugin-playwright') }],
     rules: {
       'falcondev/e2e-literal-locator-name': 'error',
       'falcondev/e2e-quarantine-issue': 'error',

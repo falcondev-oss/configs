@@ -1,6 +1,7 @@
 // @ts-check
 import { defineRule } from '@oxlint/plugins'
 /** @import { ESTree } from '@oxlint/plugins' */
+import { parameterAnnotation } from '../shared/type-annotations.js'
 
 /**
  * @typedef {ESTree.ParamPattern} Parameter
@@ -14,23 +15,6 @@ import { defineRule } from '@oxlint/plugins'
  *   | ESTree.TSFunctionType
  *   | ESTree.TSMethodSignature} ParameterOwner
  */
-
-/**
- * @param {Parameter} parameter
- * @returns {ESTree.TSTypeAnnotation | null | undefined}
- */
-function parameterAnnotation(parameter) {
-  if (parameter.type === 'TSParameterProperty') {
-    return parameterAnnotation(parameter.parameter)
-  }
-  if (parameter.type === 'RestElement') {
-    return parameter.typeAnnotation ?? parameterAnnotation(parameter.argument)
-  }
-  if (parameter.type === 'AssignmentPattern') {
-    return parameter.typeAnnotation ?? parameter.left.typeAnnotation
-  }
-  return parameter.typeAnnotation
-}
 
 /**
  * @param {Parameter} parameter

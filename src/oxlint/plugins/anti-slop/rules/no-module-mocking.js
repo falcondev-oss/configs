@@ -1,24 +1,10 @@
 // @ts-check
 import { defineRule } from '@oxlint/plugins'
 
-/** @import { ESTree, Scope, SourceCode, Variable } from '@oxlint/plugins' */
+/** @import { ESTree, SourceCode, Variable } from '@oxlint/plugins' */
+import { resolveVariable } from '../shared/scope.js'
 
 const moduleMockMethods = new Set(['doMock', 'mock', 'unstable_mockModule'])
-
-/**
- * @param {SourceCode} sourceCode
- * @param {ESTree.IdentifierReference} identifier
- * @returns {Variable | null}
- */
-function resolveVariable(sourceCode, identifier) {
-  /** @type {Scope | null} */ let scope = sourceCode.getScope(identifier)
-  while (scope !== null) {
-    const variable = scope.set.get(identifier.name)
-    if (variable !== undefined) return variable
-    scope = scope.upper
-  }
-  return null
-}
 
 /**
  * @param {ESTree.Node} node
@@ -67,10 +53,7 @@ function moduleMockCall(sourceCode, callee) {
   if (!isTestFrameworkObject(sourceCode, callee.object)) return false
   const property = callee.property
   const method = callee.computed
-    ? property.type === 'Literal' &&
-      (property.value === 'doMock' ||
-        property.value === 'mock' ||
-        property.value === 'unstable_mockModule')
+    ? property.type === 'Literal' && typeof property.value === 'string'
       ? property.value
       : null
     : property.type === 'Identifier'

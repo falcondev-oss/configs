@@ -68,8 +68,19 @@ const e = '// not a comment'
 `,
       filename: 'cases.tsx',
     },
+    `// @vitest-environment node
+/** @jsxImportSource vue */
+// prettier-ignore
+/* v8 ignore next */
+const h = import(/* @vite-ignore */ path)
+`,
   ],
   invalid: [
+    {
+      code: 'export function f() { return/* the answer */1 }',
+      output: 'export function f() { return 1 }',
+      errors: 1,
+    },
     {
       code: `// plain
 const a = 1 // trailing
@@ -130,6 +141,7 @@ ruleTester.run('no-module-let-write-in-react', noModuleLetWriteInReactRule, {
     'let pending = null; export function setPending(value) { pending = value }',
     'const holder = { value: null }; export function useHolder() { holder.value = null }',
     'let pending = null; export function useLocal() { const pending = 1; return pending }',
+    'let count = 0; export function Counter() { let count = 1; count = 2; return count }',
   ],
   invalid: flagged([
     'let pending = null; export function useClear() { return () => { pending = null } }',

@@ -2,20 +2,7 @@
 import { defineRule } from '@oxlint/plugins'
 
 /** @import { ESTree } from '@oxlint/plugins' */
-
-/**
- * @param {ESTree.TSType} type
- * @returns {string | null}
- */
-function referencedAliasName(type) {
-  if (type.type === 'TSParenthesizedType') return referencedAliasName(type.typeAnnotation)
-  if (type.type !== 'TSTypeReference' || type.typeName.type !== 'Identifier') return null
-  return type.typeArguments === null ||
-    type.typeArguments === undefined ||
-    type.typeArguments.params.length === 0
-    ? type.typeName.name
-    : null
-}
+import { referencedAliasName } from '../shared/type-annotations.js'
 
 export const noUnknownTypeAliasesRule = defineRule({
   meta: {

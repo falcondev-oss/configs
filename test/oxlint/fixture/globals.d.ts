@@ -2,6 +2,7 @@ declare namespace JSX {
   type Element = object
   interface IntrinsicElements {
     button: object
+    img: object
   }
   interface ElementChildrenAttribute {
     children: object

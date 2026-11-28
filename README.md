@@ -76,14 +76,14 @@ With [Vite+](https://viteplus.dev), put the same object in the `lint` field of `
 
 Each preset takes the files it applies to and has a default:
 
-| Preset            | Default files                   | Adds                                                                         |
-| ----------------- | ------------------------------- | ---------------------------------------------------------------------------- |
-| `vue()`           | `**/*.tsx`                      | Vue TSX slot rules                                                           |
-| `react()`         | `**/*.{jsx,tsx}`                | `react` and `jsx-a11y` plugins, React Compiler and hook rules                |
-| `reactNative()`   | `**/*.{js,jsx,ts,tsx}`          | Hermes globals, no browser globals. Use it together with `react()`           |
-| `effect()`        | `**/*.{ts,tsx,mts,cts}`         | Effect instead of `async` and `new Promise`, `Clock` instead of `new Date()` |
-| `tanstackQuery()` | all JS and TS files             | `@tanstack/eslint-plugin-query`                                              |
-| `playwright()`    | `**/e2e/**`, `**/*.e2e.{js,ts}` | `eslint-plugin-playwright` and locator rules                                 |
+| Preset            | Default files                   | Adds                                                                                 |
+| ----------------- | ------------------------------- | ------------------------------------------------------------------------------------ |
+| `vue()`           | `**/*.tsx`                      | `jsx-a11y` plugin, Vue TSX slot rules                                                |
+| `react()`         | `**/*.{jsx,tsx}`                | `react` and `jsx-a11y` plugins, React Compiler and hook rules                        |
+| `reactNative()`   | `**/*.{js,jsx,ts,tsx}`          | Hermes `crypto` global, React Native false positives. Use it together with `react()` |
+| `effect()`        | `**/*.{ts,tsx,mts,cts}`         | Effect instead of `async` and `new Promise`, `Clock` instead of `new Date()`         |
+| `tanstackQuery()` | all JS and TS files             | `@tanstack/eslint-plugin-query`                                                      |
+| `playwright()`    | `**/e2e/**`, `**/*.e2e.{js,ts}` | `eslint-plugin-playwright` and locator rules                                         |
 
 Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.
 

@@ -1,20 +1,6 @@
 // @ts-check
-/** @import { ESTree, Scope, SourceCode, Variable } from '@oxlint/plugins' */
-
-/**
- * @param {SourceCode} sourceCode
- * @param {ESTree.IdentifierReference} identifier
- * @returns {Variable | null}
- */
-function resolveVariable(sourceCode, identifier) {
-  /** @type {Scope | null} */ let scope = sourceCode.getScope(identifier)
-  while (scope !== null) {
-    const variable = scope.set.get(identifier.name)
-    if (variable !== undefined) return variable
-    scope = scope.upper
-  }
-  return null
-}
+/** @import { ESTree, SourceCode, Variable } from '@oxlint/plugins' */
+import { resolveVariable } from './scope.js'
 
 /**
  * @param {SourceCode} sourceCode

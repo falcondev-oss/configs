@@ -4,7 +4,7 @@ import { defineRule } from '@oxlint/plugins'
 /** @import { ESTree } from '@oxlint/plugins' */
 
 const directive =
-  /^\s*(?:(?:oxlint|eslint)-(?:disable|enable)|fallow-ignore|SAFETY:|@ts-(?:expect-error|ignore|nocheck|check)\b|\/\s*<reference\s|[#@]__(?:PURE|NO_SIDE_EFFECTS)__|\*\s*@(?:deprecated|public|internal)\b)/u
+  /^\s*(?:\*\s*)?(?:(?:oxlint|eslint)-(?:disable|enable)|(?:fallow|prettier|oxfmt)-ignore|(?:v8|c8|istanbul) ignore\b|SAFETY:|@ts-(?:expect-error|ignore|nocheck|check)\b|\/\s*<reference\s|[#@]__(?:PURE|NO_SIDE_EFFECTS)__|@(?:deprecated|public|internal|license|preserve|vite-ignore|vitest-environment|jsx|jsxImportSource|jsxRuntime|jsxFrag)\b)/u
 const marker = /^\s*!/u
 
 export const noCommentsRule = defineRule({
@@ -48,7 +48,13 @@ export const noCommentsRule = defineRule({
           context.report({
             node: comment,
             messageId: 'comment',
-            fix: (fixer) => fixer.removeRange(removalRange(text, (container ?? comment).range)),
+            fix: (fixer) => {
+              const range = removalRange(text, (container ?? comment).range)
+              // keep the tokens on both sides apart: `return/* c */1` must not become `return1`
+              const joinsTokens =
+                /\S/u.test(text[range[0] - 1] ?? '') && /\S/u.test(text[range[1]] ?? '')
+              return fixer.replaceTextRange(range, joinsTokens ? ' ' : '')
+            },
           })
         }
       },
