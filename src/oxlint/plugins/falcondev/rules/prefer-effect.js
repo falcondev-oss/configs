@@ -8,9 +8,10 @@ import { defineRule } from '@oxlint/plugins'
  */
 
 // Calls that take a Promise-returning callback: tRPC/oRPC procedures and middleware, workflow
-// `step.do`, database `transaction` callbacks, and Effect's own `Effect.promise` /
+// `handle` and `step.do`, database `transaction` callbacks, and Effect's own `Effect.promise` /
 // `Effect.tryPromise`.
 const boundaryCalls = new Set([
+  'handle',
   'query',
   'transaction',
   'mutation',
