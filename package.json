@@ -6,6 +6,7 @@
   "repository": "github:falcondev-oss/configs",
   "keywords": [
     "eslint-config",
+    "oxlint-config",
     "prettier-config",
     "commitlint-config"
   ],
@@ -16,6 +17,10 @@
     "./eslint": {
       "types": "./src/eslint/index.d.ts",
       "default": "./src/eslint/index.js"
+    },
+    "./oxlint": {
+      "types": "./src/oxlint/index.d.ts",
+      "default": "./src/oxlint/index.js"
     },
     "./commitlint": {
       "default": "./src/commitlint/index.js"
@@ -30,13 +35,25 @@
   },
   "scripts": {
     "lint": "eslint . && prettier --check .",
-    "lint:fix": "eslint --fix . && prettier --write ."
+    "lint:fix": "eslint --fix . && prettier --write .",
+    "test": "vitest run",
+    "type-check": "tsc -p src/oxlint"
   },
   "peerDependencies": {
     "eslint": ">=10.6.0",
+    "oxlint": ">=1.94.0",
     "prettier": ">=3.9.3",
+    "tsrs": ">=7.1.0-beta.tsrs4",
     "typescript": ">=6.0.3",
     "typescript-eslint": ">=8.62.1"
+  },
+  "peerDependenciesMeta": {
+    "oxlint": {
+      "optional": true
+    },
+    "tsrs": {
+      "optional": true
+    }
   },
   "dependencies": {
     "@antfu/eslint-config": "^9.1.0",
@@ -44,11 +61,15 @@
     "@commitlint/types": "^21.1.0",
     "@eslint-react/eslint-plugin": "^5.10.0",
     "@eslint/compat": "^2.1.0",
+    "@nkzw/eslint-plugin": "^3.0.0",
     "@nuxt/eslint-config": "^1.16.0",
+    "@oxlint/plugins": "^1.95.0",
     "@shopify/eslint-plugin": "^50.0.0",
+    "@tanstack/eslint-plugin-query": "^5.108.4",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-compat": "^7.0.2",
     "eslint-plugin-github": "^6.0.0",
+    "eslint-plugin-playwright": "^2.12.2",
     "eslint-plugin-react-refresh": "^0.5.3",
     "eslint-plugin-unicorn": "^69.0.0",
     "local-pkg": "^1.2.1",
@@ -61,8 +82,11 @@
     "@types/node": "^24.13.2",
     "bumpp": "^11.1.0",
     "eslint": "^10.6.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.9.3",
-    "typescript": "^6.0.3"
+    "tsrs": "7.1.0-beta.tsrs5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "browserslist": [
     "> 0.5% in DE, last 3 versions, Firefox ESR, not dead and fully supports es6-module",
