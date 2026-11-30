@@ -219,6 +219,16 @@ ruleTester.run('prefer-effect', preferEffectRule, {
     'Effect.tryPromise({ try: async () => fetch(url), catch: (cause) => cause })',
     'workflows.createWorkflow({ async run() {} })',
     '() => Effect.gen(function* () { return 1 })',
+    'async function draft(tx: Prisma.TransactionClient) { await tx.user.count() }',
+    'const draft = async (db: Db, tx: TransactionClient) => tx.user.count()',
+    {
+      code: 'numbers.assign([], async (assigned, tx) => tx.user.count())',
+      options: [{ boundaryCalls: ['assign'] }],
+    },
+    {
+      code: 'async function draft(tx: DrizzleTx) { await tx.select() }',
+      options: [{ boundaryParameterTypes: ['DrizzleTx'] }],
+    },
   ],
   invalid: flagged([
     'async function load() { return 1 }',
@@ -227,6 +237,9 @@ ruleTester.run('prefer-effect', preferEffectRule, {
     'new Promise((resolve) => setTimeout(resolve, 10))',
     'workflows.createWorkflow({ async validate() {} })',
     'auth(async (api) => api.getSession())',
+    'numbers.assign([], async (assigned, tx) => tx.user.count())',
+    'async function draft(tx: DrizzleTx) { await tx.select() }',
+    'async function draft(client: Prisma.Client) { await client.user.count() }',
   ]),
 })
 
