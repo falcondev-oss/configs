@@ -1,0 +1,851 @@
+[    6940ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[    6950ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[    7038ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12122ms] [WARNING] useForm: handleChange() was blocked on a disabled field (code) @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12133ms] [WARNING] useForm: handleChange() was blocked on a disabled field (code) @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12143ms] [WARNING] useForm: handleChange() was blocked on a disabled field (code) @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12150ms] [WARNING] useForm: handleChange() was blocked on a disabled field (code) @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12157ms] [WARNING] useForm: handleChange() was blocked on a disabled field (code) @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   12301ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   12318ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   12318ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   12328ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   12329ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   12339ms] [ERROR] Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED) @ http://100.84.59.31:21008/api/auth/two-factor/verify-totp:1
+[   59749ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[   60149ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[   60224ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   63864ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[   63875ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[   63925ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[   67115ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[   67120ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  163317ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  163322ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  558738ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  558745ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  576295ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  576303ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  576344ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[  600181ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  600185ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  600213ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[  644109ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  644115ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  689745ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  689750ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  689783ms] [WARNING] [NUXT_E4011] Your project has pages but the `<NuxtPage />` component has not been used. You might be using the `<RouterView />` component instead, which will not work correctly in Nuxt. If `<NuxtPage>` is rendered conditionally, this warning can be triggered before it is mounted.
+╰▶ fix: You can set `pages: false` in `nuxt.config` if you do not wish to use the Nuxt `vue-router` integration. @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[  720830ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.4_@nuxt+schema@4.6.4_@voidzero-dev+vite-plus-core@8.3.8001_@types+no_4fbf1936c78fd1f422025fbc9cf6b3d4/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=72884c8f:52
+[  720837ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.46/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=72884c8f:6302
+[  844646ms] [LOG] [vite] server connection lost. Polling for restart... @ http://100.84.59.31:21008/_nuxt/@vite/client:1080
+[  846839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  846840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  849845ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  849848ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  852838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  852839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  855839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  855840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  858849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  858876ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  861838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  861839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  864840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  864843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  867841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  867849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  870843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  870849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  873844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  873853ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  876839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  876840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  879839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  879840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  882839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  882840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  885839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  885839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  888838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  888839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  891839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  891839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  894838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  894839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  897838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  897839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  900838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  900839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  901209ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  901210ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  902213ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  902214ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  903838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  903839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  904215ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  904216ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  906838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  906839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  908217ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  908218ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  908219ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[  909838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  909839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  912838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  912839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  915839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  915839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  918838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  918839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  921838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  921839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  924839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  924840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  927838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  927839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  930838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  930839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  933838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  933839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  936838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  936839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  939839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  939839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  942839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  942839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  945839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  945839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  948838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  948839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  951838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  951839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  954839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  954840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  957838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  957840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  960838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  960839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  963838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  963839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  966838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  966839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  968220ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  968221ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  969222ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  969223ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  969838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  969839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  971224ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  971225ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  972838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  972839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  975227ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  975228ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[  975228ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[  975838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  975839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  978838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  978839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  981838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  981839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  984838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  984839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  987838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  987839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  990838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  990839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  993838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  993839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  996838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  996839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  999838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[  999839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1002838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1002839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1005838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1005839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1008838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1008839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1011838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1011839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1014839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1014839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1017838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1017839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1020838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1020839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1023855ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1023888ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1026838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1026839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1029838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1029839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1032838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1032839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1035230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1035230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1035838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1035839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1036233ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1036234ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1038235ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1038236ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1038838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1038839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1041839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1041839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1042238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1042238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1042238ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1044838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1044839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1047838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1047839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1050838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1050839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1053838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1053839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1056839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1056840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1059838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1059839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1062839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1062839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1065839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1065839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1068838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1068839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1071839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1071839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1074838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1074839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1077838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1077839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1080839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1080840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1083838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1083839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1086838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1086839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1089838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1089839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1092838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1092839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1095838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1095839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1098839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1098840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1101839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1101839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1102240ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1102241ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1103242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1103243ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1104838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1104839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1105245ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1105246ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1107838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1107839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1109247ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1109248ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1109248ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1110839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1110839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1113838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1113839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1116838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1116839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1119838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1119839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1122839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1122840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1125839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1125839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1128839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1128840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1131838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1131839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1134839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1134840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1137839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1137839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1140839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1140840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1143839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1143839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1146838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1146839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1149838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1149839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1152838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1152839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1155838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1155839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1158838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1158839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1161838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1161839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1164839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1164840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1167838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1167839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1169250ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1169251ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1170253ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1170253ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1170838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1170839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1172255ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1172256ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1173838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1173839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1176257ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1176258ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1176258ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1176838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1176839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1179838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1179839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1182838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1182839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1185838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1185839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1188838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1188839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1191838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1191839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1194838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1194839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1197839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1197839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1200839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1200840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1203839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1203839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1206839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1206840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1209838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1209839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1212838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1212839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1215838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1215839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1218838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1218839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1221839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1221839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1224838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1224839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1227838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1227839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1230838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1230839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1233838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1233839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1236260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1236260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1236838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1236838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1237262ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1237262ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1239264ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1239265ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1239839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1239841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1242838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1242839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1243266ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1243267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1243267ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1245838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1245839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1248838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1248839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1251838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1251839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1254838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1254839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1257838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1257839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1260838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1260839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1263838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1263839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1266838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1266839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1269838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1269839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1272838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1272839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1275838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1275839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1278838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1278839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1281839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1281839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1284838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1284839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1287839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1287839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1290838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1290839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1293838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1293839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1296838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1296839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1299839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1299840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1302839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1302839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1303269ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1303270ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1304273ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1304274ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1305838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1305839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1306275ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1306276ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1308838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1308839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1310277ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1310278ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1310279ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1311840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1311840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1314838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1314839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1317838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1317839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1320839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1320839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1323838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1323839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1326838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1326839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1329838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1329839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1332839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1332839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1335838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1335839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1338839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1338840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1341839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1341839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1344838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1344839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1347838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1347839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1350839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1350841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1353842ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1353844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1356840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1356841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1359841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1359843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1362840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1362842ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1365845ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1365850ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1368843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1368848ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1370290ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1370294ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1371299ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1371304ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1371864ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1371881ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1373310ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1373312ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1374839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1374840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1377314ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1377315ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1377315ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1377839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1377839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1380840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1380841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1383839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1383840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1386839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1386840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1389838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1389839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1392838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1392839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1395838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1395839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1398838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1398839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1401838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1401839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1404838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1404839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1407838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1407839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1410838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1410839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1413839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1413840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1416838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1416839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1419838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1419839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1422838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1422839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1425838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1425839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1428839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1428839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1431839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1431840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1434838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1434839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1437318ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1437319ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1437839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1437840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1438321ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1438321ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1440323ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1440324ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1440839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1440840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1443839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1443840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1444326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1444327ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1444328ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1446838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1446839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1449839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1449840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1452838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1452839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1455838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1455839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1458838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1458839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1461838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1461839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1464838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1464839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1467839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1467839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1470838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1470839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1473838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1473839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1476839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1476839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1479838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1479839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1482838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1482839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1485838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1485839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1488838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1488839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1491838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1491839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1494838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1494839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1497838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1497839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1500838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1500839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1503838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1503839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1504329ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1504330ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1505332ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1505332ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1506838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1506839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1507334ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1507335ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1509838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1509839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1511336ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1511337ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1511337ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1512838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1512839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1515838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1515839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1518838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1518839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1521839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1521840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1524839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1524840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1527839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1527841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1530839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1530840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1533839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1533839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1536838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1536839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1539838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1539839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1542838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1542839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1545839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1545839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1548839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1548839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1551838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1551839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1554839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1554839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1557838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1557839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1560838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1560839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1563839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1563840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1566839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1566840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1569839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1569839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1571339ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1571340ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1572342ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1572343ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1572839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1572839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1574346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1574346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1575839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1575840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1578349ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1578350ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1578350ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1578838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1578839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1581839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1581839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1584841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1584849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1587839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1587840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1590838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1590839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1593838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1593839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1596839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1596839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1599839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1599841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1602838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1602839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1605841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1605843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1608839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1608841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1611839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1611839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1614840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1614844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1617844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1617854ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1620844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1620851ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1623843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1623847ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1626840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1626843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1629840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1629842ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1632839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1632841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1635839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1635841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1638353ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1638355ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1638839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1638841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1639362ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1639364ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1641367ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1641368ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1641839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1641840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1644839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1644841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1645371ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1645372ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D:1
+[ 1645372ms] [ERROR] TRPCClientError: [GET] "/api/trpc/notification.unreadCount?batch=1&input=%7B%220%22%3A%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D%7D": <no response> Failed to fetch
+    at TRPCClientError.from (http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1401:10)
+    at http://100.84.59.31:21008/_nuxt/@fs/home/louis/.t3/worktrees/gunnebo-shared-lint/node_modules/.cache/vite/client/deps/dist-PeA1OBAk.js?v=72884c8f:1795:37 @ http://100.84.59.31:21008/_nuxt/@vite/client:364
+[ 1647839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1647841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1650839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1650840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1653840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1653841ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1656839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1656840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1659842ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1659843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1662839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1662840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1665838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1665839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://100.84.59.31:21008/api/health:1
+[ 1671225ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1671273ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1673480ms] [WARNING] [UFeatureHint] "second-factor" expired on 2026-11-13T23:00:00Z. Remove it. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1673569ms] [LOG] Version: 🚧  0.0.0 (1)  [000000] @ http://100.84.59.31:10000/_nuxt/app.tsx:26
+[ 1678583ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1678607ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1678836ms] [WARNING] [UFeatureHint] "second-factor" expired on 2026-11-13T23:00:00Z. Remove it. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1678863ms] [LOG] Version: 🚧  0.0.0 (1)  [000000] @ http://100.84.59.31:10000/_nuxt/app.tsx:26
+[ 1683943ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1684121ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1684150ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1684150ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1684150ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1684152ms] [WARNING] [NUXT_E1005] Error caught during app initialization.
+╰▶ fix: Check your plugins, `app:created`, and `app:beforeMount` hooks for unhandled errors. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1684152ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1684153ms] [ERROR] H3Error: Page not found: /does-not-exist-404
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/h3@1.15.11/node_modules/h3/dist/index.mjs?v=c863306f:71:15)
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/error.js?v=c863306f:10:20)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?v=c863306f:218:95
+    at fn (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:224:43)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:3891:13)
+    at callWithNuxt (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:229:22)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:85
+    at EffectScope.run (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+reactivity@3.5.44/node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js?v=c863306f:88:12)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:75)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?v=c863306f:218:64 @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1719127ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1719186ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1719731ms] [WARNING] [UFeatureHint] "second-factor" expired on 2026-11-13T23:00:00Z. Remove it. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1719764ms] [LOG] Version: 🚧  0.0.0 (1)  [000000] @ http://100.84.59.31:10000/_nuxt/app.tsx?t=1796035861428:26
+[ 1726135ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1726174ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1726400ms] [WARNING] [UFeatureHint] "second-factor" expired on 2026-11-13T23:00:00Z. Remove it. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1726431ms] [LOG] Version: 🚧  0.0.0 (1)  [000000] @ http://100.84.59.31:10000/_nuxt/app.tsx?t=1796035861428:26
+[ 1731394ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1731479ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1731533ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1731534ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1731534ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1731535ms] [WARNING] [NUXT_E1005] Error caught during app initialization.
+╰▶ fix: Check your plugins, `app:created`, and `app:beforeMount` hooks for unhandled errors. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1731537ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1731537ms] [ERROR] H3Error: Page not found: /does-not-exist-404
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/h3@1.15.11/node_modules/h3/dist/index.mjs?v=c863306f:71:15)
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/error.js?v=c863306f:10:20)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?t=1796035861475&v=c863306f:218:95
+    at fn (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:224:43)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:3891:13)
+    at callWithNuxt (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:229:22)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:85
+    at EffectScope.run (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+reactivity@3.5.44/node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js?v=c863306f:88:12)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:75)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?t=1796035861475&v=c863306f:218:64 @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1793435ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1793655ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1793942ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1794176ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1794393ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1794569ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1794704ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797341ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797431ms] [LOG] ✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220  @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@nuxt+devtools@3.4.2_@nuxt+schema@4.6.1_@upstash+redis@1.38.0_confbox@0.3.1_db0@0.3.4_@_c51146c0e1118a8a5f4dc35b20b168be/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js?v=c863306f:52
+[ 1797532ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797533ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797534ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797535ms] [WARNING] [NUXT_E1005] Error caught during app initialization.
+╰▶ fix: Check your plugins, `app:created`, and `app:beforeMount` hooks for unhandled errors. @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 1797537ms] [INFO] <Suspense> is an experimental feature and its API will likely change. @ http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:6187
+[ 1797537ms] [ERROR] H3Error: Page not found: /does-not-exist-404
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/h3@1.15.11/node_modules/h3/dist/index.mjs?v=c863306f:71:15)
+    at createError (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/error.js?v=c863306f:10:20)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?t=1796035953831&v=c863306f:218:95
+    at fn (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:224:43)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+runtime-core@3.5.44/node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js?v=c863306f:3891:13)
+    at callWithNuxt (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:229:22)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:85
+    at EffectScope.run (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/@vue+reactivity@3.5.44/node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js?v=c863306f:88:12)
+    at Object.runWithContext (http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/app/nuxt.js?v=c863306f:37:75)
+    at http://100.84.59.31:10000/_nuxt/@fs/home/louis/.t3/worktrees/teamanda-shared-lint/node_modules/.pnpm/nuxt@4.6.1_patch_hash=01e3b100156ab05759c8b6688bc164d2c5668699a8a4b673e9a36d811a6a46a2_7a24cbcc4c637afdb524dcbc45f92f33/node_modules/nuxt/dist/pages/runtime/plugins/router.js?t=1796035953831&v=c863306f:218:64 @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 2242050ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://100.84.59.31:10000/api/trpc/realtime.autoInvalidate?input=%7B%22json%22%3Anull%2C%22meta%22%3A%7B%22values%22%3A%5B%22undefined%22%5D%2C%22v%22%3A1%7D%7D:1
+[ 2246091ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
+[ 2246091ms] [WARNING] [VUE_ROUTER_R0004] No match found for location with path "/does-not-exist-404"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route @ http://100.84.59.31:10000/_nuxt/@vite/client:364
