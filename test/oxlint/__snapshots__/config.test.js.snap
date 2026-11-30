@@ -6,7 +6,6 @@ exports[`base config and presets report on the files they scope 1`] = `
   "react/Button.tsx @nkzw(require-use-effect-arguments)",
   "react/Button.tsx react(button-has-type)",
   "server/run.ts falcondev(no-raw-time-read)",
-  "server/run.ts falcondev(prefer-effect)",
   "src/base.ts anti-slop(no-unknown-parameters)",
   "src/base.ts eslint(curly)",
   "src/base.ts eslint(eqeqeq)",

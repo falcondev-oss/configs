@@ -373,7 +373,6 @@ export function effect(files = TS_FILES) {
       rules: {
         'anti-slop-effect/no-service-constructor-imports': 'error',
         'falcondev/no-raw-time-read': 'error',
-        'falcondev/prefer-effect': 'error',
       },
     },
     [
@@ -382,7 +381,6 @@ export function effect(files = TS_FILES) {
         rules: {
           'anti-slop-effect/no-service-constructor-imports': 'off',
           'falcondev/no-raw-time-read': 'off',
-          'falcondev/prefer-effect': 'off',
         },
       },
     ],

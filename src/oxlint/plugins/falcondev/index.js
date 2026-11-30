@@ -10,7 +10,6 @@ import { noModuleLetWriteInReactRule } from './rules/no-module-let-write-in-reac
 import { noRawTimeReadRule } from './rules/no-raw-time-read.js'
 import { noSingleUseHelperRule } from './rules/no-single-use-helper.js'
 import { noSlotsInComputedRule } from './rules/no-slots-in-computed.js'
-import { preferEffectRule } from './rules/prefer-effect.js'
 import { requireDisableReasonRule } from './rules/require-disable-reason.js'
 
 export default definePlugin({
@@ -25,7 +24,6 @@ export default definePlugin({
     'no-raw-time-read': noRawTimeReadRule,
     'no-single-use-helper': noSingleUseHelperRule,
     'no-slots-in-computed': noSlotsInComputedRule,
-    'prefer-effect': preferEffectRule,
     'require-disable-reason': requireDisableReasonRule,
   },
 })

@@ -81,14 +81,14 @@ Each preset takes the files it applies to and has a default:
 | `vue()`           | `**/*.tsx`                      | `jsx-a11y` plugin, Vue TSX slot rules                                                |
 | `react()`         | `**/*.{jsx,tsx}`                | `react` and `jsx-a11y` plugins, React Compiler and hook rules                        |
 | `reactNative()`   | `**/*.{js,jsx,ts,tsx}`          | Hermes `crypto` global, React Native false positives. Use it together with `react()` |
-| `effect()`        | `**/*.{ts,tsx,mts,cts}`         | Effect instead of `async` and `new Promise`, `Clock` instead of `new Date()`         |
+| `effect()`        | `**/*.{ts,tsx,mts,cts}`         | `Clock` instead of `new Date()`, no service constructor imports                      |
 | `tanstackQuery()` | all JS and TS files             | `@tanstack/eslint-plugin-query`                                                      |
 | `playwright()`    | `**/e2e/**`, `**/*.e2e.{js,ts}` | `eslint-plugin-playwright` and locator rules                                         |
 
 A preset applies its rules in an override, and overrides win over root `rules`. To turn off a preset rule, do it in an override for the same files (for `react()` and `vue()`, also repeat `plugins: ['jsx-a11y']` there):
 
 ```ts
-overrides: [{ files: ['server/jobs/**'], rules: { 'falcondev/prefer-effect': 'off' } }]
+overrides: [{ files: ['server/jobs/**'], rules: { 'falcondev/no-raw-time-read': 'off' } }]
 ```
 
 Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.
