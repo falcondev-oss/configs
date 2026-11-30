@@ -9,13 +9,21 @@
 
 ## Install
 
+Each tool section below lists what to install with it. The ESLint and Prettier dependencies are optional peers, so projects that only use oxlint, oxfmt or fallow do not install them.
+
 ```bash
-pnpm i -D prettier eslint lint-staged @commitlint/cli @falcondev-oss/configs
+pnpm i -D lint-staged @commitlint/cli @falcondev-oss/configs
 ```
 
 ## Config
 
 ### ESLint
+
+```bash
+pnpm i -D eslint typescript-eslint @antfu/eslint-config @eslint/compat @nuxt/eslint-config @shopify/eslint-plugin eslint-config-prettier eslint-plugin-compat eslint-plugin-github eslint-plugin-unicorn local-pkg
+# with `expo: true`
+pnpm i -D @eslint-react/eslint-plugin eslint-plugin-react-refresh
+```
 
 **`eslint.config.js`:**
 
@@ -137,6 +145,10 @@ pnpm i -D fallow @falcondev-oss/configs
 `rules` merges key by key with the shared config. An array in your config replaces the shared one: repeat the shared `ignoreExports` and `ignoreFindings` entries when you set your own.
 
 ### Prettier
+
+```bash
+pnpm i -D prettier prettier-plugin-tailwindcss @falcondev-oss/configs
+```
 
 **`prettier.config.js`:**
 
