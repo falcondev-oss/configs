@@ -91,13 +91,10 @@ A preset applies its rules in an override, and overrides win over root `rules`. 
 overrides: [{ files: ['server/jobs/**'], rules: { 'falcondev/prefer-effect': 'off' } }]
 ```
 
-`falcondev/prefer-effect` allows `async` callbacks that a known call runs as a Promise (`handle`, `query`, `transaction`, `Effect.tryPromise`, …) and `async` functions that take a transaction client (`TransactionClient`). Pass your own calls and client types to `effect()`:
+`falcondev/prefer-effect` allows `async` callbacks that a known call runs as a Promise (`handle`, `query`, `transaction`, `Effect.tryPromise`, …) and `async` functions that take a transaction (a parameter type named `*Transaction*` or `*Tx`, e.g. Prisma's `TransactionClient`). Pass your own calls to `effect()`:
 
 ```ts
-effect(['server/**'], {
-  boundaryCalls: ['authApi', 'assign'],
-  boundaryParameterTypes: ['DrizzleTx'],
-})
+effect(['server/**'], { boundaryCalls: ['authApi', 'assign'] })
 ```
 
 Type-aware rules need [`tsrs`](https://www.npmjs.com/package/tsrs) (or `oxlint-tsgolint`). Type errors are not reported: keep your type check, or set `options.typeCheck: true`.

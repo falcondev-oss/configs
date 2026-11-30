@@ -5,7 +5,6 @@ import { defineRule } from '@oxlint/plugins'
 
 /**
  * @typedef {ESTree.Function | ESTree.ArrowFunctionExpression} FunctionNode
- * @typedef {{ calls: Set<string>, parameterTypes: Set<string> }} Boundaries
  */
 
 // Calls that take a Promise-returning callback: tRPC/oRPC procedures and middleware, workflow
@@ -23,8 +22,9 @@ const defaultBoundaryCalls = [
   'promise',
   'tryPromise',
 ]
-// A function that takes a transaction client runs inside a transaction callback, a boundary
-const defaultBoundaryParameterTypes = ['TransactionClient']
+// A function that takes a transaction only runs inside a transaction callback, a boundary:
+// Prisma `TransactionClient`, Drizzle `PgTransaction`, Kysely and Knex `Transaction`, `Tx` aliases
+const transactionType = /Transaction|Tx$/u
 // `createWorkflow({ async run() {} })` and `Effect.tryPromise({ try: async () => ... })`
 const boundaryProperties = new Map([
   ['run', 'createWorkflow'],
@@ -36,11 +36,11 @@ export const preferEffectRule = defineRule({
     type: 'problem',
     docs: {
       description:
-        'Require backend logic to be written with Effect instead of `async` functions and `new Promise`. Callbacks that a framework or `Effect.tryPromise` turns into a Promise are allowed, and so are functions that take a transaction client.',
+        'Require backend logic to be written with Effect instead of `async` functions and `new Promise`. Callbacks that a framework or `Effect.tryPromise` turns into a Promise are allowed, and so are functions that take a transaction.',
     },
     messages: {
       async:
-        'Write backend logic with Effect, not `async`: return `Effect.gen(function* () { ... })` and `yield*` other Effects. Wrap a Promise API with `Effect.tryPromise` (or `Effect.promise` if it cannot reject), and run the Effect only at the framework boundary, for example with `ManagedRuntime.runPromise`. If a call of your own runs this callback as a Promise, add its name to the `boundaryCalls` option; if this function takes a transaction client, add the client type to `boundaryParameterTypes`.',
+        'Write backend logic with Effect, not `async`: return `Effect.gen(function* () { ... })` and `yield*` other Effects. Wrap a Promise API with `Effect.tryPromise` (or `Effect.promise` if it cannot reject), and run the Effect only at the framework boundary, for example with `ManagedRuntime.runPromise`. If a call of your own runs this callback as a Promise, add its name to the `boundaryCalls` option of `effect()`.',
       newPromise:
         'Do not build a `new Promise` in backend logic. Use `Effect.callback` for callback APIs, `Effect.sleep` for delays, and `Effect.tryPromise` to wrap a Promise API.',
     },
@@ -49,32 +49,22 @@ export const preferEffectRule = defineRule({
         type: 'object',
         properties: {
           boundaryCalls: { type: 'array', items: { type: 'string' } },
-          boundaryParameterTypes: { type: 'array', items: { type: 'string' } },
         },
         additionalProperties: false,
       },
     ],
   },
   createOnce(context) {
-    /** @type {Boundaries} */ let boundaries
+    /** @type {Set<string>} */ let boundaryCalls
     const checkFunction = (/** @type {FunctionNode} */ node) => {
-      if (node.async && !isInsideBoundary(node, boundaries))
+      if (node.async && !isInsideBoundary(node, boundaryCalls))
         context.report({ node, messageId: 'async' })
     }
     return {
       before() {
         // SAFETY: oxlint validates the options against `schema`
-        const options =
-          /** @type {{ boundaryCalls?: string[], boundaryParameterTypes?: string[] }} */ (
-            context.options[0] ?? {}
-          )
-        boundaries = {
-          calls: new Set([...defaultBoundaryCalls, ...(options.boundaryCalls ?? [])]),
-          parameterTypes: new Set([
-            ...defaultBoundaryParameterTypes,
-            ...(options.boundaryParameterTypes ?? []),
-          ]),
-        }
+        const options = /** @type {{ boundaryCalls?: string[] }} */ (context.options[0] ?? {})
+        boundaryCalls = new Set([...defaultBoundaryCalls, ...(options.boundaryCalls ?? [])])
       },
       FunctionDeclaration: checkFunction,
       FunctionExpression: checkFunction,
@@ -90,21 +80,21 @@ export const preferEffectRule = defineRule({
 // Code nested in a boundary callback already runs in Promise land.
 /**
  * @param {FunctionNode} node
- * @param {Boundaries} boundaries
+ * @param {Set<string>} calls
  */
-function isInsideBoundary(node, boundaries) {
+function isInsideBoundary(node, calls) {
   for (let /** @type {ESTree.Node | null} */ current = node; current; current = current.parent) {
-    if (isFunction(current) && isBoundary(current, boundaries)) return true
+    if (isFunction(current) && isBoundary(current, calls)) return true
   }
   return false
 }
 
 /**
  * @param {FunctionNode} node
- * @param {Boundaries} boundaries
+ * @param {Set<string>} calls
  */
-function isBoundary(node, { calls, parameterTypes }) {
-  if (node.params.some((param) => parameterTypes.has(parameterTypeName(param) ?? ''))) return true
+function isBoundary(node, calls) {
+  if (node.params.some((param) => transactionType.test(parameterTypeName(param) ?? ''))) return true
   const { parent } = node
   if (parent.type === 'CallExpression')
     return parent.arguments.includes(node) && calls.has(calleeName(parent) ?? '')

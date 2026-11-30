@@ -359,7 +359,7 @@ export function reactNative(files = ['**/*.{js,jsx,ts,tsx}']) {
 /**
  * Code written with Effect.
  * @param {string[]} [files]
- * @param {import('./index.js').EffectBoundaries} [boundaries] your own calls that run an `async` callback, and transaction client types
+ * @param {import('./index.js').EffectBoundaries} [boundaries] your own calls that run an `async` callback as a Promise
  */
 export function effect(files = TS_FILES, boundaries = {}) {
   return preset(

@@ -225,10 +225,8 @@ ruleTester.run('prefer-effect', preferEffectRule, {
       code: 'numbers.assign([], async (assigned, tx) => tx.user.count())',
       options: [{ boundaryCalls: ['assign'] }],
     },
-    {
-      code: 'async function draft(tx: DrizzleTx) { await tx.select() }',
-      options: [{ boundaryParameterTypes: ['DrizzleTx'] }],
-    },
+    'async function draft(tx: PgTransaction<Schema>) { await tx.select() }',
+    'async function draft(db: Db, tx: DbTx) { await tx.select() }',
   ],
   invalid: flagged([
     'async function load() { return 1 }',
@@ -238,7 +236,7 @@ ruleTester.run('prefer-effect', preferEffectRule, {
     'workflows.createWorkflow({ async validate() {} })',
     'auth(async (api) => api.getSession())',
     'numbers.assign([], async (assigned, tx) => tx.user.count())',
-    'async function draft(tx: DrizzleTx) { await tx.select() }',
+    'async function load(ctx: RequestCtx) { await ctx.db.user.count() }',
     'async function draft(client: Prisma.Client) { await client.user.count() }',
   ]),
 })
