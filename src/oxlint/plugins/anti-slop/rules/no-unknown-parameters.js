@@ -36,12 +36,25 @@ function parameterName(parameter, sourceText) {
     : sourceText.replace(/\s*:\s*unknown\s*$/u, '')
 }
 
+/**
+ * The rejection handler of `.catch(fn)` or `.then(_, fn)`: `typescript/use-unknown-in-catch-callback-variable` requires its `unknown`.
+ * @param {ParameterOwner} node
+ */
+function isRejectionHandler(node) {
+  const { parent } = node
+  if (parent?.type !== 'CallExpression' || parent.callee.type !== 'MemberExpression') return false
+  const { property } = parent.callee
+  if (property.type !== 'Identifier') return false
+  const index = parent.arguments.indexOf(/** @type {ESTree.Expression} */ (node))
+  return (property.name === 'catch' && index === 0) || (property.name === 'then' && index === 1)
+}
+
 export const noUnknownParametersRule = defineRule({
   meta: {
     type: 'problem',
     docs: {
       description:
-        'Disallow explicitly unknown function parameters except `cause`; decode unknown input at its I/O boundary instead.',
+        'Disallow explicitly unknown function parameters except `cause` and promise rejection handlers; decode unknown input at its I/O boundary instead.',
     },
     messages: {
       unknownParameter:
@@ -50,6 +63,7 @@ export const noUnknownParametersRule = defineRule({
   },
   createOnce(context) {
     const checkParameters = (/** @type {ParameterOwner} */ node) => {
+      if (isRejectionHandler(node)) return
       for (const parameter of node.params) {
         const annotation = parameterAnnotation(parameter)
         if (annotation?.typeAnnotation.type !== 'TSUnknownKeyword') continue

@@ -55,9 +55,16 @@ ruleTester.run('no-shape-in-symbol-names', noForbiddenTermInSymbolNamesRule, {
 })
 
 ruleTester.run('no-unknown-parameters', noUnknownParametersRule, {
-  valid: ['function wrap(cause: unknown) {}', 'function handle(payload: Payload) {}'],
+  valid: [
+    'function wrap(cause: unknown) {}',
+    'function handle(payload: Payload) {}',
+    'promise.catch((err: unknown) => report(err))',
+    'promise.then(use, function (err: unknown) {})',
+  ],
   invalid: [
     { code: 'function handle(payload: unknown) {}', errors: 1 },
+    { code: 'promise.then((value: unknown) => value)', errors: 1 },
+    { code: 'run((err: unknown) => report(err))', errors: 1 },
     { code: 'const handle = (value: unknown) => value', errors: 1 },
     { code: 'declare function takes(value: unknown): void', errors: 1 },
   ],
