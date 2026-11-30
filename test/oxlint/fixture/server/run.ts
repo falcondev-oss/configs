@@ -1,3 +1,3 @@
-export async function run() {
+export function run() {
   return new Date()
 }

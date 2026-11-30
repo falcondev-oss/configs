@@ -359,9 +359,8 @@ export function reactNative(files = ['**/*.{js,jsx,ts,tsx}']) {
 /**
  * Code written with Effect.
  * @param {string[]} [files]
- * @param {import('./index.js').EffectBoundaries} [boundaries] your own calls that run an `async` callback as a Promise
  */
-export function effect(files = TS_FILES, boundaries = {}) {
+export function effect(files = TS_FILES) {
   return preset(
     {
       files,
@@ -374,7 +373,6 @@ export function effect(files = TS_FILES, boundaries = {}) {
       rules: {
         'anti-slop-effect/no-service-constructor-imports': 'error',
         'falcondev/no-raw-time-read': 'error',
-        'falcondev/prefer-effect': ['error', boundaries],
       },
     },
     [
@@ -383,7 +381,6 @@ export function effect(files = TS_FILES, boundaries = {}) {
         rules: {
           'anti-slop-effect/no-service-constructor-imports': 'off',
           'falcondev/no-raw-time-read': 'off',
-          'falcondev/prefer-effect': 'off',
         },
       },
     ],

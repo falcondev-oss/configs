@@ -8,7 +8,6 @@ import { noModuleLetWriteInReactRule } from '../../src/oxlint/plugins/falcondev/
 import { noRawTimeReadRule } from '../../src/oxlint/plugins/falcondev/rules/no-raw-time-read.js'
 import { noSingleUseHelperRule } from '../../src/oxlint/plugins/falcondev/rules/no-single-use-helper.js'
 import { noSlotsInComputedRule } from '../../src/oxlint/plugins/falcondev/rules/no-slots-in-computed.js'
-import { preferEffectRule } from '../../src/oxlint/plugins/falcondev/rules/prefer-effect.js'
 import { requireDisableReasonRule } from '../../src/oxlint/plugins/falcondev/rules/require-disable-reason.js'
 import { ruleTester } from './rule-tester.js'
 
@@ -202,42 +201,6 @@ ruleTester.run('no-slots-in-computed', noSlotsInComputedRule, {
   invalid: flagged([
     'const a = computed(() => !!slots.default)',
     'const a = computed(() => Object.keys(slots))',
-  ]),
-})
-
-ruleTester.run('prefer-effect', preferEffectRule, {
-  valid: [
-    'procedure.query(async ({ ctx }) => run(effect))',
-    'procedure.mutation(async ({ ctx }) => { await run(effect) })',
-    'procedure.handler(async ({ context }) => { const f = async () => 1; return f() })',
-    'base.use(async ({ next }) => next())',
-    "step.do('name', async () => 1)",
-    "workflow.handle(async (input, step) => step.do('send', async () => 1))",
-    'query(async (db) => db.user.count())',
-    'db.transaction(async (tx) => tx.user.count())',
-    'Effect.promise(async () => file.arrayBuffer())',
-    'Effect.tryPromise({ try: async () => fetch(url), catch: (cause) => cause })',
-    'workflows.createWorkflow({ async run() {} })',
-    '() => Effect.gen(function* () { return 1 })',
-    'async function draft(tx: Prisma.TransactionClient) { await tx.user.count() }',
-    'const draft = async (db: Db, tx: TransactionClient) => tx.user.count()',
-    {
-      code: 'numbers.assign([], async (assigned, tx) => tx.user.count())',
-      options: [{ boundaryCalls: ['assign'] }],
-    },
-    'async function draft(tx: PgTransaction<Schema>) { await tx.select() }',
-    'async function draft(db: Db, tx: DbTx) { await tx.select() }',
-  ],
-  invalid: flagged([
-    'async function load() { return 1 }',
-    'const load = async () => 1',
-    'const a = { async load() { return 1 } }',
-    'new Promise((resolve) => setTimeout(resolve, 10))',
-    'workflows.createWorkflow({ async validate() {} })',
-    'auth(async (api) => api.getSession())',
-    'numbers.assign([], async (assigned, tx) => tx.user.count())',
-    'async function load(ctx: RequestCtx) { await ctx.db.user.count() }',
-    'async function draft(client: Prisma.Client) { await client.user.count() }',
   ]),
 })
 
